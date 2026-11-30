@@ -3,106 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Independent educational resources for safer social VR communities.">
+<meta name="description" content="A general online safety notice and official reporting resources.">
 <title>VR Predator Awareness</title>
 <link rel="stylesheet" href="styles.css">
 <script defer src="site-settings.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
-<a class="skip" href="#home">Skip to content</a>
 <header>
-  <div class="wrap">
-    <nav aria-label="Main navigation">
-      <a class="brand" href="#home" data-setting="brand">VR Predator Awareness</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button>
-      <div class="links" id="main-menu">
-        <a href="#home">Home</a>
-        <a href="#prevention">Awareness</a>
-        <a href="#response">Response</a>
-        <a href="#archive">Archive</a>
-        <a href="#resources">Report</a>
-        <a href="#faq">FAQ</a>
-      </div>
-    </nav>
-  </div>
+<div class="wrap"><nav aria-label="Main navigation">
+<a class="brand" data-setting="brand" href="#home">VR Predator Awareness</a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="menu" type="button">Menu</button>
+<div class="links" id="menu"><a href="#home">Warning</a><a href="#report">Reporting</a></div>
+</nav></div>
 </header>
 <main id="home">
-  <div class="hero">
-    <div class="wrap">
-      <span class="eyebrow">Independent educational initiative</span>
-      <h1 data-setting="headline">Safer communities start with accountability.</h1>
-      <p class="lead" data-setting="introduction">Recognize online exploitation, support affected people, and report concerns responsibly in social VR.</p>
-      <div class="actions">
-        <a class="btn primary" href="#resources">Find reporting resources</a>
-        <a class="btn" href="#archive">Explore the archive</a>
-      </div>
-    </div>
-  </div>
-  <div class="wrap">
-    <section id="prevention">
-      <span class="eyebrow">01 / Awareness</span>
-      <h2>Recognize concerning behavior</h2>
-      <div class="grid">
-        <article class="card"><h3>Pressure and secrecy</h3><p>Requests to hide conversations, share sexual material, or move into private channels can be warning signs.</p></article>
-        <article class="card"><h3>Boundary violations</h3><p>Unwanted sexual conversations, coercion, threats, and repeated disregard for boundaries deserve attention.</p></article>
-        <article class="card"><h3>Supporting young people</h3><p>Encourage a trusted adult, blocking, reporting, and access to appropriate professional support.</p></article>
-      </div>
-    </section>
-    <section id="response">
-      <span class="eyebrow">02 / Responsible response</span>
-      <h2>How to respond safely</h2>
-      <div class="grid">
-        <article class="card"><span class="tag">Step 1</span><h3>Prioritize safety</h3><p>Use blocking and reporting tools. Contact emergency services if someone is in immediate danger.</p></article>
-        <article class="card"><span class="tag">Step 2</span><h3>Record observations</h3><p>Distinguish first-hand observations from hearsay. Do not seek out or redistribute illegal sexual material.</p></article>
-        <article class="card"><span class="tag">Step 3</span><h3>Report privately</h3><p>Provide relevant information through official reporting channels. Avoid public accusations or attempts to identify affected minors.</p></article>
-      </div>
-    </section>
-    <section id="archive">
-      <span class="eyebrow">03 / Knowledge library</span>
-      <h2 data-setting="archiveTitle">Safeguarding knowledge archive</h2>
-      <p>Search educational guidance by topic. This library does not host individual case records.</p>
-      <div class="archive-tools">
-        <label for="archive-search">Search the archive</label>
-        <input class="search" id="archive-search" type="search" placeholder="Search topics…" autocomplete="off">
-        <div class="filters" role="group" aria-label="Filter resources">
-          <button type="button" class="filter" data-category="all" aria-pressed="true">All</button>
-          <button type="button" class="filter" data-category="awareness" aria-pressed="false">Awareness</button>
-          <button type="button" class="filter" data-category="reporting" aria-pressed="false">Reporting</button>
-          <button type="button" class="filter" data-category="privacy" aria-pressed="false">Privacy</button>
-        </div>
-        <p id="result-count" role="status"></p>
-      </div>
-      <div class="grid" id="archive-grid">
-        <article class="card" data-category="awareness"><span class="tag">Awareness</span><h3>Healthy online boundaries</h3><p>Everyone has the right to decline uncomfortable conversations and leave interactions without explanation.</p></article>
-        <article class="card" data-category="reporting"><span class="tag">Reporting</span><h3>Clear, accurate reports</h3><p>Describe what happened, relevant dates and context. Be transparent about what is uncertain.</p></article>
-        <article class="card" data-category="privacy"><span class="tag">Privacy</span><h3>Protecting sensitive information</h3><p>Do not publicly share private messages, identifiers, addresses, or confidential records about other people.</p></article>
-        <article class="card" data-category="awareness"><span class="tag">Awareness</span><h3>Community moderation</h3><p>Set clear rules, provide accessible reporting channels, and respond consistently to safety concerns.</p></article>
-        <article class="card" data-category="reporting"><span class="tag">Reporting</span><h3>When to escalate</h3><p>Suspected exploitation should be reported to qualified authorities rather than pursued through confrontation.</p></article>
-        <article class="card" data-category="privacy"><span class="tag">Privacy</span><h3>Responsible communication</h3><p>Focus on prevention and support. Avoid speculation, public shaming, and sharing information that identifies affected people.</p></article>
-      </div>
-      <p id="empty" hidden>No matching resources. Try another search.</p>
-    </section>
-    <section id="resources">
-      <span class="eyebrow">04 / Official resources</span>
-      <h2>Where to report concerns</h2>
-      <div class="grid">
-        <article class="card"><h3>VRChat support</h3><p>Find the platform's current safety and reporting guidance.</p><a class="btn" href="https://help.vrchat.com/">VRChat Help Center</a></article>
-        <article class="card"><h3>CyberTipline</h3><p>Report suspected online child sexual exploitation to NCMEC.</p><a class="btn" href="https://report.cybertip.org/">CyberTipline</a></article>
-        <article class="card"><h3>Child safety information</h3><p>Access information and support through the National Center for Missing &amp; Exploited Children.</p><a class="btn" href="https://www.missingkids.org/">NCMEC website</a></article>
-      </div>
-    </section>
-    <section id="faq">
-      <span class="eyebrow">05 / Frequently asked questions</span>
-      <h2>Common questions</h2>
-      <details><summary>Is this an official VRChat website?</summary><p>No. This is an independent educational resource, not affiliated with VRChat or law enforcement.</p></details>
-      <details><summary>Can I submit a report through this website?</summary><p>No. Use the official reporting channels listed above.</p></details>
-      <details><summary>Does an account ban establish a criminal conviction?</summary><p>No. Platform enforcement and court findings are separate matters.</p></details>
-      <details><summary>Should I publish private evidence online?</summary><p>Keep sensitive records private and follow applicable legal and professional guidance. Protect minors and others from unwanted identification.</p></details>
-    </section>
-    <section><div class="note"><strong>Immediate danger?</strong> Contact local emergency services. This site does not collect reports or personal information.</div></section>
-  </div>
+<div class="hero"><div class="wrap">
+<span class="eyebrow">General public safety notice</span>
+<h1 data-setting="headline">Online safety warning</h1>
+<p class="lead" data-setting="introduction">Sexual exploitation, coercion, and grooming of minors are unacceptable. If you encounter suspected abuse, prioritize safety and report it through official channels.</p>
+<div class="actions"><a class="btn primary" href="#report">Report concerns</a></div>
+</div></div>
+<div class="wrap">
+<section aria-label="Immediate safety"><div class="notice"><strong>Immediate danger?</strong> Contact local emergency services. Do not share identifying details of minors publicly or organize harassment.</div></section>
+<section id="report">
+<h2>Official reporting channels</h2>
+<div class="grid">
+<article class="card"><h3>CyberTipline</h3><p>Report suspected online child sexual exploitation.</p><a class="btn" href="https://report.cybertip.org/">Submit a report</a></article>
+<article class="card"><h3>NCMEC</h3><p>Find child safety information and support.</p><a class="btn" href="https://www.missingkids.org/">Visit NCMEC</a></article>
+</div>
+</section>
+</div>
 </main>
-<footer><div class="wrap"><strong data-setting="brand">VR Predator Awareness</strong><p>Independent educational information and official reporting links.</p><a href="#home">Back to top</a></div></footer>
-</body>
-</html>
+<footer><div class="wrap">Independent general safety notice. No individual allegations or private records are published here.</div></footer>
+</body></html>
