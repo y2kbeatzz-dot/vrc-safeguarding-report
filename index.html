@@ -14,7 +14,7 @@
 <script>
 // EDIT PUBLIC SETTINGS HERE. Keep the case label non-identifying.
 // Use only a reviewed public folder without sensitive or identifying materials.
-const settings={caseLabel:"Case 001",publicDriveUrl:""};
+const settings={caseLabel:"Case 001",publicDriveUrl:"https://drive.google.com/drive/folders/1cujO37oeYv7SXVTavU2zexjK6uEgf6yl?usp=drive_link"};
 document.querySelectorAll('[data-case]').forEach(el=>el.textContent=settings.caseLabel);
 document.title=settings.caseLabel+" — Archive";
 const drive=document.getElementById('drive');try{const u=new URL(settings.publicDriveUrl);if(u.protocol==='https:'&&u.hostname==='drive.google.com'){drive.href=u.href;drive.target='_blank';drive.rel='noopener noreferrer';drive.textContent='Open public Drive folder ↗';drive.classList.remove('disabled');drive.removeAttribute('aria-disabled')}}catch{}
